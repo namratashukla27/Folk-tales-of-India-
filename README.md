@@ -47,7 +47,7 @@ This allows users to read the stories sequentially without leaving the page.
 *  Fully responsive website
 *  Smooth navigation between sections
 *  Interactive story book
-*  Previous and ➡️ Next story navigation
+*  Previous and Next story navigation
 *  Clean and visually engaging UI
 *  Single-page website structure
 *  🇮🇳 Indian flag element in the About section
@@ -136,6 +136,12 @@ The website focuses on:
 Open `index.html` directly in your browser.
 
 You can also use the **Live Server** extension in VS Code for development.
+
+
+* Live Demo
+
+Live Website:
+https://namratashukla27.github.io/Folk-tales-of-India-/
 
 
 ##  What I Learned
