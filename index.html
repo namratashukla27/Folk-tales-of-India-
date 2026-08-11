@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Folk Tales of India</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">India FolkTales</div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#stories">Story Book</a></li>
+        <li><a href="#about">About</a></li>
+    </ul>
+</nav>
+
+<!-- Hero Section -->
+<header class="hero" id="home">
+    <video src="video.mp4" class="hero-video" autoplay muted loop></video>
+    <div class="hero-text">
+        <h1>Welcome to Indian Folk Tales</h1>
+        <p>Explore stories from Rajasthan, Kerala, Punjab and more.</p>
+    </div>
+</header>
+
+<!-- Story Section -->
+<section class="story-container" id="stories">
+
+    <div class="story-slider">
+
+        <!-- Rajasthan Story -->
+        <div class="story-card active">
+            <img src="images/rajasthan-story.jpg" class="story-image" style="object-position: top;" alt="Rajasthan Story">
+            <div class="story-text">
+                <h2>Rajasthan Story</h2>
+                <p>Once upon a time in Rajasthan, a brave prince saved his village from a great drought by discovering a hidden well. His wisdom and courage were remembered for generations.</p>
+            </div>
+        </div>
+
+        <!-- Kerala Story -->
+        <div class="story-card">
+            <img src="images/kerala-story.jpg" class="story-image" style="object-position: top;" alt="Kerala Story">
+            <div class="story-text">
+                <h2>Kerala Story</h2>
+                <p>In Kerala, a clever fisherman helped his village by building a unique floating garden. His determination and skill made the village prosperous.</p>
+            </div>
+        </div>
+
+        <!-- Punjab Story -->
+        <div class="story-card">
+            <img src="images/punjab-story.jpg" class="story-image" style="object-position: center;" alt="Punjab Story">
+            <div class="story-text">
+                <h2>Punjab Story</h2>
+                <p>In Punjab, a farmer’s honesty and courage led him to discover a hidden treasure that helped the entire village. People still tell his story proudly.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Buttons -->
+    <div class="buttons">
+        <button id="prev">Previous</button>
+        <button id="next">Next</button>
+    </div>
+
+</section>
+<!-- About Section -->
+<section id="about" class="about-section">
+    <h2>About This Project</h2>
+
+    <!-- Indian Flag -->
+    <div class="india-flag">
+        <div class="flag saffron"></div>
+        <div class="flag white">
+    <img src="images/ashoka-chakra.svg" class="chakra-svg" alt="Ashoka Chakra">
+</div>
+        <div class="flag green"></div>
+    </div>
+
+    <p class="about-text">
+    <strong>Folk Tales of India</strong> is an interactive digital storybook
+    designed to preserve and showcase the rich cultural heritage, traditions,
+    and moral values of India. Each story represents a different Indian state
+    and reflects timeless lessons passed down through generations.
+    <br><br>
+    This individual mini project is developed using <strong>HTML, CSS, and
+    JavaScript</strong> with a strong focus on responsive design, user
+    experience, and visual aesthetics. The project combines modern web
+    technologies with traditional Indian storytelling to create an engaging
+    and educational platform.
+</p>
+</section>
+<!-- Footer -->
+<footer id="about">
+    <p>© 2026 Folk Tales of India | IKS Mini Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+// Navbar scroll effect
+window.addEventListener("scroll", function() {
+    if (window.scrollY > 20) {
+        document.body.classList.add("scrolled");
+    } else {
+        document.body.classList.remove("scrolled");
+    }
+});
+</script>
+<footer class="project-footer">
+    <p class="author-name">By Namrata Shukla</p>
+</footer>
+
+</body>
+</html>
